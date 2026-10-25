@@ -4,6 +4,8 @@
 |--------------|----------------------------------------------------------------------------------|
 | Prepared by  | Collaboration b/t Helpful Engineering, Kids Operating Room, and Public Invention |
 | Date         | October 13, 2026                                                                 |
+| Drive link   |   https://docs.google.com/document/d/1tXyZTkieGl01Pz5UseVG87geIYTHsekj/edit?usp=sharing&ouid=109447365533553573537&rtpof=true&sd=true                                         |
+
 
 ## Contents
 
